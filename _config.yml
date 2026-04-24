@@ -1,0 +1,16 @@
+title: PUAAViC Community Blog
+description: "Insights, news and stories from the Peradeniya University Alumni Australia Victoria Chapter in Melbourne, Victoria."
+url: "https://hasithajayamaha.github.io"
+baseurl: "/puaavic-seo-blog"
+author: PUAAViC
+lang: en
+
+# SEO
+twitter:
+  username: puaavic
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hasithajayamaha.github.io/puaavic-seo-blog/sitemap.xml
